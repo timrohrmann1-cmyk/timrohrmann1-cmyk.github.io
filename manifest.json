@@ -1,0 +1,16 @@
+{
+  "name": "Grace Swipe · Daily Bible Verses",
+  "short_name": "Grace Swipe",
+  "description": "Short Bible verses to swipe through, a daily streak, and full chapters. Reading is always free.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3EDE2",
+  "theme_color": "#F3EDE2",
+  "lang": "en-US",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

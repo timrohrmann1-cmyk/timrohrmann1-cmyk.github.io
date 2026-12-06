@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://timrohrmann1-cmyk.github.io/sitemap.xml
